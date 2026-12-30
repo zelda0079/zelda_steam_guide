@@ -213,9 +213,9 @@ www.unknowncheats.me/forum/payday-the-heist/125051-script-complete-challenges-pa
 
 ## 最後 
 如果你覺得這份指南有幫助，可以加入群組  
-https://steamcommunity.com/groups/steam_buybuybuy
+https://steamcommunity.com/groups/steam_buybuybuy  
 和關注鑑賞家  
-https://store.steampowered.com/curator/33923354/
+https://store.steampowered.com/curator/33923354/  
 鑑賞家會在遊戲評論中分享一些我玩過遊戲的資源和攻略  
 群組會提供免費和組合包遊戲的資訊  
 
@@ -224,6 +224,6 @@ https://store.steampowered.com/curator/33923354/
 如果想令更多人看到這個指南  
 請幫忙加入最愛和按讚  
 同時幫我的評論按個讚  
-https://steamcommunity.com/id/zelda0079/recommended/24240
+https://steamcommunity.com/id/zelda0079/recommended/24240  
 謝謝！  
 
