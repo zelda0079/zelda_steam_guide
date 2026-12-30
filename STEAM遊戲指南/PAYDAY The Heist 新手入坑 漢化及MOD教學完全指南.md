@@ -194,8 +194,6 @@ https://drive.google.com/file/d/1UGeyymTE2QBVYINDM3hh0eM_AU09y85Z/view
 https://steamcommunity.com/app/24240/discussions/0/1636416951446578287/?ctp=2
 #58
 
-==============================================================
-
 ## 黑色MOD
 
 **普遍認為作弊，是否使用自行考慮**
