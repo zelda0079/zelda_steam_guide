@@ -19,3 +19,17 @@ http://www.wellife.com.tw/service/?p=12027
 2. [[氣球塔防5]BTD5電腦4.7漢化！！完全漢化+修復文本錯位！（原作者：GetRotation）](https://www.bilibili.com/video/BV1yczKBWEBd/) 又是棄了坑
 
 3. [《氣球塔防5（Bloons TD 5）》終極版 v4.8 中文漢化+全DLC+漢化補靪 免安裝硬碟版【百度/迅雷/誇克】](https://bbs.3dmgame.com/forum.php?mod=viewthread&tid=6692452&pid=391580232&page=1&extra=#pid391580232) 3大媽盜版聚集地，但是有漢化文件，可以單獨下載。
+
+## 最後 
+
+如果你覺得這份指南有幫助，可以加入群組
+
+https://steamcommunity.com/groups/steam_buybuybuy
+
+和關注鑑賞家
+
+https://store.steampowered.com/curator/33923354/
+
+鑑賞家會在遊戲評論中分享一些我玩過遊戲的資源和攻略
+
+群組會提供免費和組合包遊戲的資訊
