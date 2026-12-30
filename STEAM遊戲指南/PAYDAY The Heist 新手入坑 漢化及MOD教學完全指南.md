@@ -1,7 +1,5 @@
 # PAYDAY: The Heist 新手入坑、漢化及MOD教學完全指南
 
-
-
 ## 更新相關
 
 （關於20-Oct-2026 的更新）  
@@ -23,30 +21,26 @@ https://forum.gamer.com.tw/G2.php?bsn=20328&sn=116
 https://steamcommunity.com/app/24240/discussions/0/1759104257586450418/  
 有各種各樣的說明和指南  
 
-
-
 ## 漢化 
+
 PDLG漢化組製作 《收獲日：掠奪》(PAYDAY: The Heist) 漢化補丁 1.04  
 這個應該是最新，最好的  
 
 出處  
-https://keylol.com/t141982-1-1
+https://keylol.com/t141982-1-1  
 大陸玩家下載（只有新版）  
-http://pan.baidu.com/s/1skFk63F
-
-
+http://pan.baidu.com/s/1skFk63F  
 
 國際玩家下載新版：  
-https://mega.nz/file/cEQEDSLI#n0SdEGVd8_5IMdrd4uvdEZTf0Erdh1jBqkkPiq6YXnw
+https://mega.nz/file/cEQEDSLI#n0SdEGVd8_5IMdrd4uvdEZTf0Erdh1jBqkkPiq6YXnw  
 
 國際玩家下載(舊版，怕有人想要玩舊版)  
-https://mega.nz/file/BVYi0ZJR#faEstZMTMVbxSygYVyF59W6YpxwjHduG9hLLsT9S-iA
+https://mega.nz/file/BVYi0ZJR#faEstZMTMVbxSygYVyF59W6YpxwjHduG9hLLsT9S-iA  
 
 下載後覆蓋遊戲目錄，相當簡單易用  
 
-
-
 ## 核心MOD
+
 以下三個互不兼容  
 3選1  
 
@@ -89,6 +83,7 @@ DorHUD也能HOOK LUA，但是不能KEYBIND，可能需要做成MOD才可以
 很容易看出原因  
 
 ## MOD分享 
+
 Test Place (PD:TH)  
 https://modworkshop.net/mod/35454  
 試鎗用地圖  
@@ -113,13 +108,9 @@ WTFBM v1.2.2 - a HUD mod for PAYDAY 1
 https://modworkshop.net/mod/19303  
 PD1最好用的HUD MOD, 而DORHUD事實上並不是HUD MOD  
 
-
-
 ## PD2Hook.yml 範例 
 
 ```
-
-
 Config:
 OutputMode: 3
 OutputFile: PD2Hook.log
@@ -161,12 +152,10 @@ PostRequireScripts:
 #CloseScripts are again, optional, see the README, yadda yadda.
 CloseScripts:
 - LUA\statesaver.lua
-
 ```
 
-
-
 ## 灰色MOD分享 
+
 灰色地帶的MOD，會改變遊戲難度，或是涉及作弊  
 
 PD:TH Health Regen  
@@ -201,17 +190,18 @@ https://steamcommunity.com/app/24240/discussions/0/1636416951446578287/?ctp=2
 **普遍認為作弊，是否使用自行考慮**
 
 DLC和面具解鎖  
-www.unknowncheats.me/forum/payday-the-heist/271604-dlc-mask-unlocker-mods.html  
+https://www.unknowncheats.me/forum/payday-the-heist/271604-dlc-mask-unlocker-mods.html  
 DORHUD的PD2HOOK可用  
 
 解鎖挑戰成就  
-www.unknowncheats.me/forum/payday-the-heist/277351-script-lay-hands-challenge.html  
+https://www.unknowncheats.me/forum/payday-the-heist/277351-script-lay-hands-challenge.html  
 LUA腳本以KEYBIND形式  
-www.unknowncheats.me/forum/payday-the-heist/125051-script-complete-challenges-payday-heist.html  
+https://www.unknowncheats.me/forum/payday-the-heist/125051-script-complete-challenges-payday-heist.html  
 這是挑戰的ID，參考#8 202行開始  
 有些挑戰要求多人，這遊戲已經沒人玩，有需要可以自行解決。  
 
 ## 最後 
+
 如果你覺得這份指南有幫助，可以加入群組  
 https://steamcommunity.com/groups/steam_buybuybuy  
 和關注鑑賞家  
@@ -219,11 +209,8 @@ https://store.steampowered.com/curator/33923354/
 鑑賞家會在遊戲評論中分享一些我玩過遊戲的資源和攻略  
 群組會提供免費和組合包遊戲的資訊  
 
-
-
 如果想令更多人看到這個指南  
 請幫忙加入最愛和按讚  
 同時幫我的評論按個讚  
 https://steamcommunity.com/id/zelda0079/recommended/24240  
 謝謝！  
-
