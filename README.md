@@ -13,3 +13,13 @@ https://store.steampowered.com/curator/33923354/
 
 https://steamcommunity.com/id/zelda0079/recommended/  
 謝謝！  
+
+
+
+---
+
+本倉不定期同步到GITEE
+
+記得的話都會去同步
+
+[zelda_steam_guide](https://gitee.com/zelda0079/zelda_steam_guide)
