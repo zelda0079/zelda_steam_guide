@@ -10,7 +10,7 @@
 
 如圖 
 
-![](I:\\zelda_steam_guide\\STEAM教學\\鑑賞家遊戲領取指令\\console.png)
+![](https://github.com/zelda0079/zelda_steam_guide/blob/main/STEAM%E6%95%99%E5%AD%B8/%E9%91%91%E8%B3%9E%E5%AE%B6%E9%81%8A%E6%88%B2%E9%A0%98%E5%8F%96%E6%8C%87%E4%BB%A4/console.png?raw=true)
 
 然後輸入下面指令
 
